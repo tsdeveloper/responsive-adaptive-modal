@@ -1,0 +1,61 @@
+@use './reset';
+
+:root {
+  font-size: 10px;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.5;
+}
+
+ul, li, a {
+  font-size: 1.5rem;
+}
+
+.modal {
+  display: flex;
+  width: 30rem;
+  margin: 2rem auto;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+  background-color: #764af1;
+  color: white;
+  border-radius: 1rem;
+  padding: 1.5rem 2rem;
+
+  &__title {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 0 1rem;
+
+    &--links {
+      display: flex;
+      text-decoration: none;
+      padding: 1rem 2rem;
+      border-radius: 1rem;
+      flex-basis: 50%;
+
+      &:first-child {
+        color: white;
+        background-color: #9772fb;
+      }
+
+      &:last-child {
+        background-color: white;
+        color: #764af1;
+      }
+    }
+  }
+}
+
+
+
+
+
+
